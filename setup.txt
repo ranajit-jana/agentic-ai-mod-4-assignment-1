@@ -1,0 +1,19 @@
+Setup Instructions
+==================
+
+1. Create a Virtual Environment
+   python -m venv venv
+
+2. Activate the Virtual Environment
+
+   On Linux/macOS:
+   source venv/bin/activate
+
+   On Windows:
+   venv\Scripts\activate
+
+3. Install Dependencies
+   pip install -r requirements.txt
+
+4. Run the Application
+   streamlit run app.py

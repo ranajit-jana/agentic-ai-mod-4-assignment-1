@@ -1,0 +1,153 @@
+# TechTrend Innovations — Customer Support FAQ
+# Encoding: UTF-8
+# Embedded using: OpenAI text-embedding-3-small (1536 dimensions)
+# Vector store: ChromaDB (local, persisted to ./chroma_db/)
+# Each Q&A block is treated as one document chunk.
+# ------------------------------------------------------------
+
+Q: How do I reset my password?
+A: To reset your password:
+1. Go to the TechTrend login page at app.techtrend.io/login.
+2. Click "Forgot Password?" below the login form.
+3. Enter your registered email address and click Submit.
+4. Check your inbox for a reset link (valid for 30 minutes).
+5. Click the link, enter your new password twice, and save.
+If you don't receive the email within 5 minutes, check your spam folder or contact support@techtrend.io.
+
+Q: How do I change my email address?
+A: To update your account email:
+1. Log in to your TechTrend account.
+2. Go to Settings → Profile → Contact Details.
+3. Click Edit next to your current email.
+4. Enter your new email and click Verify.
+5. A confirmation link will be sent to the new address — click it to confirm.
+Note: Your old email remains active until the new one is confirmed.
+
+Q: How do I cancel my subscription?
+A: To cancel your TechTrend subscription:
+1. Log in and go to Settings → Billing → Subscription.
+2. Click "Cancel Subscription" at the bottom of the page.
+3. Select a cancellation reason (optional) and confirm.
+Your access continues until the end of the current billing period. No refunds are issued for partial months.
+
+Q: How do I upgrade or downgrade my plan?
+A: To change your plan:
+1. Go to Settings → Billing → Plans.
+2. Select the plan you want and click Switch Plan.
+3. Upgrades take effect immediately; the cost difference is prorated.
+4. Downgrades take effect at the next billing cycle.
+
+Q: Why was I charged twice?
+A: Duplicate charges can happen due to a payment retry after a network timeout.
+Steps to resolve:
+1. Go to Settings → Billing → Invoices to confirm whether two invoices were issued.
+2. If yes, email billing@techtrend.io with your account email and invoice numbers.
+3. Our billing team will reverse the duplicate charge within 3–5 business days.
+
+Q: How do I request a refund?
+A: TechTrend offers refunds within 14 days of purchase for annual plans.
+To request a refund:
+1. Email billing@techtrend.io with subject "Refund Request — [your account email]".
+2. Include your invoice number and reason for the refund.
+3. Refunds are processed within 5–7 business days back to the original payment method.
+Monthly subscriptions are not eligible for refunds for partial months.
+
+Q: How do I add a team member to my account?
+A: To invite a team member:
+1. Go to Settings → Team → Members.
+2. Click Invite Member and enter their email address.
+3. Select their role (Admin, Editor, or Viewer) and click Send Invite.
+4. They will receive an email invitation valid for 48 hours.
+
+Q: How do I remove a team member?
+A: To remove a team member:
+1. Go to Settings → Team → Members.
+2. Find the member and click the three-dot menu next to their name.
+3. Select Remove Member and confirm.
+Their access is revoked immediately. Any data they created remains in the account.
+
+Q: The software is running slowly. What should I do?
+A: If TechTrend is running slowly:
+1. Clear your browser cache and cookies (Ctrl+Shift+Delete on Windows, Cmd+Shift+Delete on Mac).
+2. Try a different browser (Chrome or Firefox recommended).
+3. Disable browser extensions that may interfere.
+4. Check your internet connection speed at speedtest.net.
+5. If the issue persists, check status.techtrend.io for any ongoing incidents.
+6. Contact support with your browser version and a screenshot of the slow behaviour.
+
+Q: The software is not loading / I see a blank screen.
+A: Steps to fix a blank screen:
+1. Hard-refresh the page: Ctrl+F5 (Windows) or Cmd+Shift+R (Mac).
+2. Clear browser cache and cookies.
+3. Disable ad-blockers or try incognito mode.
+4. Try a different browser.
+5. Check status.techtrend.io for outages.
+If none of these work, email support@techtrend.io with your browser, OS, and a screenshot.
+
+Q: I cannot log in to my account.
+A: If you cannot log in:
+1. Make sure Caps Lock is off and you are using the correct email.
+2. Try resetting your password using the "Forgot Password?" link.
+3. If you use SSO (Google or Microsoft login), make sure you're clicking the correct button.
+4. Clear cookies and try again.
+5. If your account may have been suspended, contact support@techtrend.io.
+
+Q: How do I enable two-factor authentication (2FA)?
+A: To enable 2FA:
+1. Go to Settings → Security → Two-Factor Authentication.
+2. Click Enable 2FA.
+3. Scan the QR code with an authenticator app (Google Authenticator or Authy).
+4. Enter the 6-digit code to confirm setup.
+5. Save your backup codes in a safe place — these are shown once only.
+
+Q: How do I export my data?
+A: To export your data:
+1. Go to Settings → Account → Data Export.
+2. Select the data range and format (CSV or JSON).
+3. Click Request Export.
+4. You will receive a download link by email within 1 hour.
+Large exports may take longer. Exports are retained for 24 hours.
+
+Q: How do I integrate TechTrend with Slack?
+A: To connect TechTrend with Slack:
+1. Go to Settings → Integrations → Slack.
+2. Click Connect Slack and authorise the TechTrend app in your Slack workspace.
+3. Choose the channel for notifications and click Save.
+You will now receive real-time alerts in Slack for the events you select.
+
+Q: How do I connect TechTrend to my CRM (Salesforce / HubSpot)?
+A: To connect a CRM:
+1. Go to Settings → Integrations → CRM.
+2. Select Salesforce or HubSpot.
+3. Click Authorise and log in to your CRM account.
+4. Map the fields you want to sync and click Save.
+Bi-directional sync runs every 15 minutes. Manual sync is available via the Sync Now button.
+
+Q: How do I reset my API key?
+A: To reset your API key:
+1. Go to Settings → Developer → API Keys.
+2. Click Regenerate next to your current key.
+3. Confirm the action — your old key is invalidated immediately.
+4. Update your integrations with the new key.
+Store your API key securely and never share it publicly.
+
+Q: I am getting an "Access Denied" error.
+A: An "Access Denied" error means your account role does not have permission for that action.
+Steps:
+1. Ask your account Admin to check your role under Settings → Team → Members.
+2. Admins can upgrade your role to Editor or Admin as needed.
+3. If you are the account owner and still see this error, contact support@techtrend.io.
+
+Q: How do I delete my account?
+A: To permanently delete your TechTrend account:
+1. Go to Settings → Account → Danger Zone.
+2. Click Delete Account and enter your password to confirm.
+3. All data will be permanently deleted within 30 days.
+This action is irreversible. Export your data first if needed (Settings → Account → Data Export).
+
+Q: How do I contact TechTrend support?
+A: You can reach TechTrend support through:
+- Live chat: Available in-app Monday–Friday, 9am–6pm EST.
+- Email: support@techtrend.io (response within 24 hours).
+- Phone: +1-800-TECHTREND (Enterprise customers only).
+- Status page: status.techtrend.io for real-time incident updates.
